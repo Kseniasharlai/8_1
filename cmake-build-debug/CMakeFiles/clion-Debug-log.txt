@@ -1,0 +1,19 @@
+/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_MAKE_PROGRAM=/Applications/CLion.app/Contents/bin/ninja/mac/aarch64/ninja /opt/homebrew/opt/llvm -G Ninja -S /Users/ksenia/CLionProjects/8 -B /Users/ksenia/CLionProjects/8/cmake-build-debug
+CMake Warning:
+  Ignoring extra path from command line:
+
+   "/opt/homebrew/opt/llvm"
+
+
+CMake Warning:
+  Ignoring extra path from command line:
+
+   "/opt/homebrew/opt/llvm"
+
+
+-- Found LLVM 21.1.5
+-- Using LLVMConfig.cmake in: /opt/homebrew/opt/llvm/lib/cmake/llvm
+-- Found libclang: /opt/homebrew/Cellar/llvm/21.1.5/lib/libclang.dylib
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /Users/ksenia/CLionProjects/8/cmake-build-debug
